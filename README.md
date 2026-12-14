@@ -1,4 +1,4 @@
-## 🔥 GitHub Contribution Streak
+## 🔥 GitHub Contribution Streaks
  
 <div align="center">
  
